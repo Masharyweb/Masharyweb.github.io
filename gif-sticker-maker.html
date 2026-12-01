@@ -3,31 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-
-<title>GIF Maker، صانع ومحرر GIF — ملصقات وستيكرات AI | مشاري محمد</title>
-<meta name="description" content="GIF Sticker، GIF Maker، Editor: ملصقات وستيكرات متحركة جيف: تطبيق أندرويد من تطوير مشاري محمد يحوّل الفيديو وGIF والصور إلى ملصقات متحركة، بخطوط عربية وإزالة الخلفية بالذكاء الاصطناعي."><meta name="keywords" content="ستيكرات, ملصقات, ستيكرات متحركة, ملصقات متحركة, ستيكرات جيف, صانع ملصقات, صانع ملصقات, تحويل الفيديو الى ستيكر, GIF Sticker, GIF Maker, Editor, مشاري محمد">
+<title>قصة تطبيق GIF Sticker Maker Studio: كيف بنيته | مشاري محمد</title>
+<meta name="description" content="مشاري محمد يحكي قصة بناء تطبيق GIF Sticker Maker Studio لصناعة ملصقات واتساب المتحركة: الفكرة، التحديات، التقنيات، والدروس.">
 <link rel="canonical" href="https://masharyweb.site/gif-sticker-maker.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="author" content="مشاري محمد">
-
-<meta property="og:type" content="website">
+<meta name="author" content="Mashary M. Mazeid">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://masharyweb.site/gif-sticker-maker.html">
-<meta property="og:title" content="ملصقات وستيكرات متحركة جيف — GIF Sticker, GIF Maker, Editor | مشاري محمد">
-<meta property="og:description" content="حوّل صورك وملفات GIF إلى ملصقات واتساب، مع نص وإيموجي وفلاتر.">
+<meta property="og:title" content="قصة تطبيق GIF Sticker Maker Studio: كيف بنيته">
+<meta property="og:description" content="الفكرة والتحديات والتقنيات وراء تطبيق ملصقات واتساب المتحركة.">
 <meta property="og:image" content="https://masharyweb.site/gif4sticker-icon.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ملصقات وستيكرات متحركة جيف — GIF Sticker, GIF Maker, Editor | مشاري محمد">
-<meta name="twitter:description" content="حوّل صورك وملفات GIF إلى ملصقات واتساب — تطوير مشاري محمد.">
-<meta name="twitter:image" content="https://masharyweb.site/gif4sticker-icon.png">
-
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-
 <style>
 :root{--ink:#0D0D0D;--white:#FAFAFA;--accent:#1A6EFF;--accent2:#00C6A2;--muted:#6B7280;--border:#E5E7EB;--card:#F8F9FB;--mono:'Space Mono',monospace;--sans:'Cairo',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
@@ -102,276 +94,69 @@ footer{text-align:center;padding:2rem 5%;font-family:var(--mono);font-size:.74re
 .shots{justify-content:flex-start}.shot{width:172px}}
 .card .more{display:inline-block;margin-top:.6rem;font-size:.85rem;font-weight:700;color:#2563eb}a.card{text-decoration:none;color:inherit;display:block}a.card:hover{transform:translateY(-3px)}
 </style>
+<style>
+.story{max-width:720px;margin:0 auto;padding:40px 5% 20px}
+.story h2{font-size:1.45rem;font-weight:900;margin:2.2rem 0 .7rem}
+.story p{font-size:1.04rem;margin-bottom:1rem;color:#1f2937}
+.story ul{margin:0 1.3rem 1rem;font-size:1.02rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1.4rem 0}
+.fact{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1rem;text-align:center}
+.fact b{display:block;font-size:1.5rem;color:var(--accent)}
+.fact span{font-size:.85rem;color:var(--muted)}
+.phead h1{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900;margin:.6rem 0}
+.phead .pic{border-radius:22px}
+.ctas{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
+.links a{color:var(--accent)}
+</style>
 </head>
 <body>
-
 <nav>
 <a href="index.html" class="nav-brand"><img src="profile.jpg" class="nav-photo" alt="التقني مشاري محمد"><div class="nav-name"><strong>التقني مشاري محمد</strong><span>معمار أنظمة رقمية</span></div></a>
 <button class="nav-toggle" onclick="document.getElementById('nl').classList.toggle('open')">&#9776;</button>
 <ul class="nav-links" id="nl"><li><a href="index.html#about">من أنا</a></li><li><a href="index.html#skills">المهارات</a></li><li><a href="index.html#projects">المشاريع</a></li><li><a href="misbaha.html">المسبحة</a></li><li><a href="index.html#contact">تواصل</a></li></ul>
 </nav>
-
 <section class="phead">
-<div class="lbl">// PROJECT — GIF4STICKER</div>
-<img src="gif4sticker-icon.png" class="pic" alt="أيقونة تطبيق GIF4Sticker" width="96" height="96">
-<h1>GIF Sticker, GIF Maker, Editor</h1>
-<p class="one">ملصقات وستيكرات متحركة جيف من الفيديو والصور</p>
-<span class="stt s-live">متاح على Google Play</span><span class="stt s-dev">الإصدار 2.2</span>
+<div class="lbl">// PROJECT STORY</div>
+<img src="gif4sticker-icon.png" class="pic" alt="أيقونة GIF Sticker Maker Studio" width="96" height="96">
+<h1>قصة GIF Sticker Maker Studio: كيف بنيته</h1>
+<p class="one">تطبيق أندرويد لصناعة ملصقات واتساب المتحركة من الفيديو والصور وGIF</p>
 <div class="ctas">
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.whatsappstickers.stickermakerforwhatsapp" target="_blank" rel="noopener">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.9 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.6 8.9 2.7-2.7 3.4 2c.9.5.9 1.5 0 2l-3.4 2-2.7-2.7-1.3-1.3 1.3-1.3zM5.1 1.3l9.3 5.5-2.2 2.2L5.1 1.3zm0 21.4 7.1-7.7 2.2 2.2-9.3 5.5z"/></svg>
-تحميل من Google Play</a>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.whatsappstickers.stickermakerforwhatsapp" target="_blank" rel="noopener">تحميل من Google Play</a>
 <a class="btn-o" href="https://gifsticker.me/" target="_blank" rel="noopener">الموقع الرسمي gifsticker.me</a>
 </div>
-<div class="tags"><span class="tg">Android</span><span class="tg">WhatsApp Stickers</span><span class="tg">Animated GIF</span><span class="tg">مجاني</span></div>
 </section>
-
-<div class="shots rv">
-<img class="shot" src="img/photo-to-anime-ai-sticker-ar.webp" alt="صورتك أنمي وكرتون - بالذكاء الاصطناعي في ثواني | GIF Sticker, GIF Maker, Editor" width="320" height="569" loading="lazy">
-<img class="shot" src="img/animated-ai-sticker-ar.webp" alt="خلّ ستكرك يتحرك - نطّة، نبض، دوران… وGIF | GIF Sticker, GIF Maker, Editor" width="320" height="569" loading="lazy">
-<img class="shot" src="img/ai-sticker-from-text-ar.webp" alt="اكتب والذكاء يرسم - أي فكرة تصير ستكر | GIF Sticker, GIF Maker, Editor" width="320" height="569" loading="lazy">
-<img class="shot" src="img/sticker-pack-maker-ar.webp" alt="حزمتك جاهزة بضغطة - حتى 30 ستكر وبدون حساب | GIF Sticker, GIF Maker, Editor" width="320" height="569" loading="lazy">
+<article class="story">
+<h2>البداية</h2>
+<p>الفكرة جت من شي بسيط: كنت أبي أسوي ملصق متحرك من مقطع فيديو قصير وأرسله في قروب واتساب، ولقيت أغلب التطبيقات يا معقدة يا مليانة إعلانات تقطع الشغل. قلت أسوي تطبيق أستخدمه أنا قبل أي أحد: تختار المقطع، تقصه، تشيل الخلفية، وتضيفه لواتساب بخطوات قليلة.</p>
+<h2>وش يسوي التطبيق</h2>
+<ul>
+<li>تحويل الفيديو وملفات GIF إلى ملصقات واتساب متحركة.</li>
+<li>إزالة خلفية الصور والفيديو بالذكاء الاصطناعي.</li>
+<li>ملصقات كتابة بخطوط عربية وإيموجي.</li>
+<li>ملصقات بصوت، وحفظ الحالات، وخلفيات متحركة، وويدجات.</li>
+</ul>
+<h2>أصعب التحديات</h2>
+<p><strong>حدود واتساب.</strong> الملصق المتحرك لازم يكون 10 ثواني أو أقل وبحجم صغير، وأيقونة الحزمة ما تتعدى 50 كيلوبايت. أخذ مني وقت طويل أوصل لضغط يحافظ على جودة الحركة وفي نفس الوقت يقبله واتساب من أول مرة.</p>
+<p><strong>الملصقات الصوتية.</strong> لما بدأ واتساب يطرح ميزة الملصق بصوت، كانت تنزل للمستخدمين على دفعات. فصار لازم التطبيق يتعامل بذكاء مع أجهزة وصلتها الميزة وأجهزة ما وصلتها.</p>
+<p><strong>اللغات.</strong> المستخدمين من دول كثيرة، فترجمت التطبيق وموقعه لعشرات اللغات، ومنها لهجات عربية مختلفة، علشان كل واحد يلقى الشرح بلغته.</p>
+<h2>التقنيات</h2>
+<p>التطبيق مبني بـ Kotlin و Jetpack Compose على أندرويد، مع معالجة الفيديو والصور داخل التطبيق، وFirebase للتحليلات والإعدادات عن بعد. والموقع gifsticker.me صفحات ثابتة خفيفة على GitHub Pages.</p>
+<div class="facts">
+<div class="fact"><b>4.9</b><span>تقييم المستخدمين على Google Play</span></div>
+<div class="fact"><b>مجاني</b><span>بدون اشتراك</span></div>
+<div class="fact"><b>Android</b><span>Kotlin + Compose</span></div>
 </div>
-<p class="cap">اضغط على أي لقطة لتكبيرها</p>
-
-<section class="rv">
-<div class="lbl">// 01 — ABOUT</div><h2 class="ttl">عن التطبيق</h2><div class="div"></div>
-<div class="atext">
-<p><strong>GIF Sticker, GIF Maker, Editor</strong> تطبيق أندرويد طوّرته بنفسي من الصفر بلغة Kotlin وJetpack Compose. فكرته بسيطة: اللحظة اللي ضحّكتك في مقطع فيديو أو GIF تستاهل تصير ستيكر متحرك ترسله لأصحابك.</p>
-<p>تختار المقطع، تقص الثانية اللي تهمك، تكتب كلمتك بخط عربي، وتكون حزمة الستيكرات جاهزة في ثوانٍ. وفيه إزالة خلفية بالذكاء الاصطناعي للصور، وإطاراً بإطار للفيديو.</p>
-<p>للتطبيق موقع رسمي فيه الشروحات والأسئلة الشائعة: <a href="https://gifsticker.me/ar/" target="_blank" rel="noopener">gifsticker.me</a>.</p>
-</div>
-</div>
-</section>
-
-<section class="rv">
-<div class="lbl">// 02 — FEATURES</div><h2 class="ttl">المميزات</h2><div class="div"></div>
-<div class="grid">
-<a class="card" href="https://gifsticker.me/video-to-sticker/" title="تحويل الفيديو إلى ستيكر" target="_blank" rel="noopener"><div class="ci">🎬</div><h3>من الفيديو إلى ستيكر</h3><p>اختر أي مقطع واحتفظ بالثانية اللي تهمك، مع سرعة من 0.5x إلى 2x.</p><span class="more">تحويل الفيديو إلى ستيكر ←</span></a>
-<a class="card" href="https://gifsticker.me/gif-to-sticker/" title="تحويل GIF إلى ستيكر" target="_blank" rel="noopener"><div class="ci">🎞️</div><h3>من GIF إلى ستيكر</h3><p>مكتبة GIF مدمجة للبحث، أو استخدم ملفاتك من الجوال.</p><span class="more">تحويل GIF إلى ستيكر ←</span></a>
-<a class="card" href="https://gifsticker.me/ai-background-removal/" title="إزالة خلفية الصور والفيديو" target="_blank" rel="noopener"><div class="ci">✂️</div><h3>إزالة الخلفية بالذكاء الاصطناعي</h3><p>للصور، وإطاراً بإطار للفيديو.</p><span class="more">إزالة خلفية الصور والفيديو ←</span></a>
-<a class="card" href="https://gifsticker.me/text-stickers/" title="ستيكرات كتابة بخطوط عربية" target="_blank" rel="noopener"><div class="ci">✍️</div><h3>خطوط عربية</h3><p>11 خطاً و18 لوناً لكتابة كلمتك فوق الستيكر.</p><span class="more">ستيكرات كتابة بخطوط عربية ←</span></a>
-<a class="card" href="https://gifsticker.me/how-to-make-animated-stickers/" title="طريقة عمل ستيكرات متحركة" target="_blank" rel="noopener"><div class="ci">📦</div><h3>حزم حتى 30 ستيكر</h3><p>حزم ثابتة وأخرى متحركة، جاهزة للإرسال.</p><span class="more">طريقة عمل ستيكرات متحركة ←</span></a>
-<a class="card" href="https://gifsticker.me/faq/" title="الأسئلة الشائعة" target="_blank" rel="noopener"><div class="ci">🔓</div><h3>بدون تسجيل</h3><p>افتح التطبيق وابدأ فوراً، بدون حساب.</p><span class="more">الأسئلة الشائعة ←</span></a>
-</div>
-</section>
-
-<section class="rv"><div class="lbl">// LANGUAGES</div><h2 class="ttl">متوفر بلغتك</h2><div class="div"></div><div class="tags" style="justify-content:center;flex-wrap:wrap"><a class="tg" href="https://gifsticker.me/" lang="en" hreflang="en" title="GIF Sticker, GIF Maker, Editor" target="_blank" rel="noopener">English · GIF Sticker, GIF Maker, Editor</a><a class="tg" href="https://gifsticker.me/ar/" lang="ar" hreflang="ar" title="صانع ملصقات متحركة" target="_blank" rel="noopener">العربية · صانع ملصقات متحركة</a><a class="tg" href="https://gifsticker.me/pt/" lang="pt-BR" hreflang="pt-BR" title="Criar Figurinhas" target="_blank" rel="noopener">Português · Criar Figurinhas</a><a class="tg" href="https://gifsticker.me/es/" lang="es" hreflang="es" title="Crear Stickers" target="_blank" rel="noopener">Español · Crear Stickers</a><a class="tg" href="https://gifsticker.me/id/" lang="id" hreflang="id" title="Buat Stiker Animasi" target="_blank" rel="noopener">Indonesia · Buat Stiker Animasi</a><a class="tg" href="https://gifsticker.me/tr/" lang="tr" hreflang="tr" title="Sticker Yapma" target="_blank" rel="noopener">Türkçe · Sticker Yapma</a><a class="tg" href="https://gifsticker.me/de/" lang="de" hreflang="de" title="Sticker erstellen" target="_blank" rel="noopener">Deutsch · Sticker erstellen</a></div></section>
-
-<section class="rv">
-<div class="lbl">// 03 — HOW IT WORKS</div><h2 class="ttl">كيف يشتغل</h2><div class="div"></div>
-<ol class="steps">
-<li>اضغط + لإنشاء حزمة جديدة</li>
-<li>اختر فيديو أو GIF أو صورة</li>
-<li>قص الجزء اللي تبيه واضبط السرعة</li>
-<li>أضف نصاً بخط عربي أو إيموجي</li>
-<li>اضغط إضافة وأرسله في محادثاتك</li>
-</ol>
-</section>
-
-<section class="cs" style="max-width:none">
-<div class="cin">
-<div class="lbl">// 04 — DOWNLOAD</div><h2 class="ttl">حمّل GIF Sticker, GIF Maker, Editor</h2><div class="div"></div>
-<p class="sub" style="margin-top:1.2rem">مجاني · أندرويد · بدون تسجيل</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.whatsappstickers.stickermakerforwhatsapp" target="_blank" rel="noopener">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.9 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.6 8.9 2.7-2.7 3.4 2c.9.5.9 1.5 0 2l-3.4 2-2.7-2.7-1.3-1.3 1.3-1.3zM5.1 1.3l9.3 5.5-2.2 2.2L5.1 1.3zm0 21.4 7.1-7.7 2.2 2.2-9.3 5.5z"/></svg>
-تحميل من Google Play</a>
-</div>
-</section>
-
+<h2>وش تعلمت</h2>
+<p>إن أحسن ميزة هي اللي تختصر خطوة على المستخدم. وإن الاستماع للتقييمات أهم من أي خطة: كثير من التحديثات جت من تعليقات المستخدمين نفسهم.</p>
+<h2>جرّبه</h2>
+<p class="links">التطبيق متاح مجاناً على <a href="https://play.google.com/store/apps/details?id=com.whatsappstickers.stickermakerforwhatsapp" target="_blank" rel="noopener">Google Play</a>، والشروحات والمقالات كلها في الموقع الرسمي <a href="https://gifsticker.me/ar/" target="_blank" rel="noopener">gifsticker.me</a>.</p>
+</article>
 <footer>© <span id="y">2026</span> التقني مشاري محمد — masharyweb.site</footer>
-
-<div class="lb" id="lb"><button aria-label="إغلاق">&times;</button><img id="lbimg" src="" alt=""></div>
-
-<script>
-document.getElementById('y').textContent=new Date().getFullYear();
-var lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
-document.querySelectorAll('.shot').forEach(function(s){s.addEventListener('click',function(){lbimg.src=s.src;lbimg.alt=s.alt;lb.classList.add('on')})});
-lb.addEventListener('click',function(){lb.classList.remove('on')});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-</script>
-
 <script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "MobileApplication",
- "@id": "https://gifsticker.me/#app",
- "name": "GIF Sticker, GIF Maker, Editor",
- "alternateName": [
-  "GIF Sticker",
-  "GIF4Sticker",
-  "ملصقات وستيكرات متحركة جيف",
-  "صانع ملصقات متحركة"
- ],
- "description": "تطبيق أندرويد يحوّل الفيديو وملفات GIF والصور إلى ستيكرات وملصقات متحركة، مع إزالة الخلفية بالذكاء الاصطناعي وخطوط عربية.",
- "url": "https://gifsticker.me/",
- "mainEntityOfPage": "https://masharyweb.site/gif-sticker-maker.html",
- "installUrl": "https://play.google.com/store/apps/details?id=com.whatsappstickers.stickermakerforwhatsapp",
- "downloadUrl": "https://play.google.com/store/apps/details?id=com.whatsappstickers.stickermakerforwhatsapp",
- "sameAs": [
-  "https://play.google.com/store/apps/details?id=com.whatsappstickers.stickermakerforwhatsapp",
-  "https://gifsticker.me/",
-  "https://www.instagram.com/gif_sticker_maker/",
-  "https://x.com/Gif_Sticker_me",
-  "https://www.youtube.com/@gif_sticker",
-  "https://www.facebook.com/profile.php?id=61595179018463"
- ],
- "applicationCategory": "MultimediaApplication",
- "operatingSystem": "Android",
- "inLanguage": [
-  "ar",
-  "en"
- ],
- "image": "https://masharyweb.site/gif4sticker-icon.png",
- "screenshot": [
-  "https://masharyweb.site/gif4sticker-1.jpg"
- ],
- "featureList": [
-  "تحويل الفيديو إلى ستيكر",
-  "تحويل GIF إلى ستيكر",
-  "إزالة خلفية الصور والفيديو",
-  "ستيكرات كتابة بخطوط عربية",
-  "طريقة عمل ستيكرات متحركة",
-  "الأسئلة الشائعة"
- ],
- "offers": {
-  "@type": "Offer",
-  "price": "0",
-  "priceCurrency": "USD"
- },
- "author": {
-  "@type": "Person",
-  "@id": "https://masharyweb.site/#person",
-  "name": "Mashary M. Mazeid",
-  "alternateName": "مشاري محمد",
-  "url": "https://masharyweb.site/"
- },
- "creator": {
-  "@id": "https://masharyweb.site/#person"
- },
- "publisher": {
-  "@id": "https://masharyweb.site/#person"
- },
- "subjectOf": [
-  {
-   "@type": "WebPage",
-   "name": "تحويل الفيديو إلى ستيكر",
-   "url": "https://gifsticker.me/video-to-sticker/",
-   "inLanguage": "en"
-  },
-  {
-   "@type": "WebPage",
-   "name": "تحويل GIF إلى ستيكر",
-   "url": "https://gifsticker.me/gif-to-sticker/",
-   "inLanguage": "en"
-  },
-  {
-   "@type": "WebPage",
-   "name": "إزالة خلفية الصور والفيديو",
-   "url": "https://gifsticker.me/ai-background-removal/",
-   "inLanguage": "en"
-  },
-  {
-   "@type": "WebPage",
-   "name": "ستيكرات كتابة بخطوط عربية",
-   "url": "https://gifsticker.me/text-stickers/",
-   "inLanguage": "en"
-  },
-  {
-   "@type": "WebPage",
-   "name": "طريقة عمل ستيكرات متحركة",
-   "url": "https://gifsticker.me/how-to-make-animated-stickers/",
-   "inLanguage": "en"
-  },
-  {
-   "@type": "WebPage",
-   "name": "الأسئلة الشائعة",
-   "url": "https://gifsticker.me/faq/",
-   "inLanguage": "en"
-  }
- ],
- "keywords": "ستيكرات, ملصقات, ستيكرات متحركة, ملصقات متحركة, ستيكرات جيف, صانع ملصقات, صانع ملصقات, تحويل الفيديو الى ستيكر, GIF Sticker, GIF Maker, Editor, مشاري محمد"
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"قصة GIF Sticker Maker Studio: كيف بنيته","inLanguage":"ar","url":"https://masharyweb.site/gif-sticker-maker.html","image":"https://masharyweb.site/gif4sticker-icon.png","author":{"@id":"https://masharyweb.site/#person"},"about":{"@id":"https://gifsticker.me/#app"},"dateModified":"2026-12-01"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://masharyweb.site/"},{"@type":"ListItem","position":2,"name":"قصة GIF Sticker Maker Studio","item":"https://masharyweb.site/gif-sticker-maker.html"}]}
+]}
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebPage",
- "@id": "https://masharyweb.site/gif-sticker-maker.html",
- "url": "https://masharyweb.site/gif-sticker-maker.html",
- "name": "GIF Sticker, GIF Maker, Editor — صانع ملصقات متحركة",
- "inLanguage": "ar",
- "about": {
-  "@id": "https://gifsticker.me/#app"
- },
- "author": {
-  "@id": "https://masharyweb.site/#person"
- },
- "significantLink": [
-  "https://gifsticker.me/video-to-sticker/",
-  "https://gifsticker.me/gif-to-sticker/",
-  "https://gifsticker.me/ai-background-removal/",
-  "https://gifsticker.me/text-stickers/",
-  "https://gifsticker.me/how-to-make-animated-stickers/",
-  "https://gifsticker.me/faq/"
- ],
- "mainEntity": {
-  "@type": "ItemList",
-  "name": "شروحات GIF Sticker, GIF Maker, Editor",
-  "itemListElement": [
-   {
-    "@type": "ListItem",
-    "position": 1,
-    "name": "تحويل الفيديو إلى ستيكر",
-    "url": "https://gifsticker.me/video-to-sticker/"
-   },
-   {
-    "@type": "ListItem",
-    "position": 2,
-    "name": "تحويل GIF إلى ستيكر",
-    "url": "https://gifsticker.me/gif-to-sticker/"
-   },
-   {
-    "@type": "ListItem",
-    "position": 3,
-    "name": "إزالة خلفية الصور والفيديو",
-    "url": "https://gifsticker.me/ai-background-removal/"
-   },
-   {
-    "@type": "ListItem",
-    "position": 4,
-    "name": "ستيكرات كتابة بخطوط عربية",
-    "url": "https://gifsticker.me/text-stickers/"
-   },
-   {
-    "@type": "ListItem",
-    "position": 5,
-    "name": "طريقة عمل ستيكرات متحركة",
-    "url": "https://gifsticker.me/how-to-make-animated-stickers/"
-   },
-   {
-    "@type": "ListItem",
-    "position": 6,
-    "name": "الأسئلة الشائعة",
-    "url": "https://gifsticker.me/faq/"
-   }
-  ]
- }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"BreadcrumbList",
-  "itemListElement":[
-    {"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://masharyweb.site/"},
-    {"@type":"ListItem","position":2,"name":"المشاريع","item":"https://masharyweb.site/#projects"},
-    {"@type":"ListItem","position":3,"name":"GIF Sticker, GIF Maker, Editor","item":"https://masharyweb.site/gif-sticker-maker.html"}
-  ]
-}
-</script>
-
 </body>
 </html>
